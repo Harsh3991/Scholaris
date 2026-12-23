@@ -1,0 +1,50 @@
+{
+  "summary": {
+    "precision@5": 0.4667,
+    "recall@5": 0.8611,
+    "mrr": 0.9167,
+    "questions": 6,
+    "corpus_documents": 9,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "retrieval": "Sentence Transformers + ChromaDB cosine similarity",
+    "external_api_calls": 0
+  },
+  "rows": [
+    {
+      "id": 1,
+      "precision": 0.6,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 2,
+      "precision": 0.4,
+      "recall": 0.6666666666666666,
+      "rr": 0.5
+    },
+    {
+      "id": 3,
+      "precision": 0.4,
+      "recall": 0.5,
+      "rr": 1.0
+    },
+    {
+      "id": 4,
+      "precision": 0.4,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 5,
+      "precision": 0.4,
+      "recall": 1.0,
+      "rr": 1.0
+    },
+    {
+      "id": 6,
+      "precision": 0.6,
+      "recall": 1.0,
+      "rr": 1.0
+    }
+  ]
+}

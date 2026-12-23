@@ -1,0 +1,61 @@
+[
+  {
+    "id": 1,
+    "question": "How is AI used in medical imaging diagnosis and radiology workflows?",
+    "relevant_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10487271/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9152694/",
+      "https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/list-super-intelligence-enabled-medical-devices"
+    ],
+    "label_rationale": "The review covers radiology applications and workflows, the validation review covers image-based diagnosis, and the FDA page lists authorized AI-enabled medical devices."
+  },
+  {
+    "id": 2,
+    "question": "What benefits and limitations have been reported for AI-assisted diagnosis?",
+    "relevant_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10487271/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9152694/",
+      "https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/list-super-intelligence-enabled-medical-devices"
+    ],
+    "label_rationale": "These sources discuss diagnostic and workflow applications, performance changes on external validation, and the regulatory status and scope of authorized devices."
+  },
+  {
+    "id": 3,
+    "question": "What implementation challenges, ethics, and validation gaps affect AI in healthcare?",
+    "relevant_urls": [
+      "https://www.who.int/publications/i/item/9789240029200",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9152694/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13324645/",
+      "https://www.nature.com/articles/s41591-020-1034-x"
+    ],
+    "label_rationale": "WHO addresses health-AI ethics and governance; the reviews address external validation and bias; CONSORT-AI provides clinical-trial reporting guidance for AI interventions."
+  },
+  {
+    "id": 4,
+    "question": "How does AI support drug discovery and what are the implementation barriers?",
+    "relevant_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12177741/",
+      "https://www.who.int/publications/i/item/9789240029200"
+    ],
+    "label_rationale": "The review covers AI/ML across drug discovery, while WHO discusses potential health and drug-development uses alongside governance considerations."
+  },
+  {
+    "id": 5,
+    "question": "What privacy and confidentiality concerns arise when AI is used in healthcare?",
+    "relevant_urls": [
+      "https://www.who.int/publications/i/item/9789240029200",
+      "https://www.who.int/publications/i/item/9789240084759"
+    ],
+    "label_rationale": "These WHO guidance documents discuss governance and ethical risks for health AI, including generative and multimodal systems that may process health data."
+  },
+  {
+    "id": 6,
+    "question": "What risks do hallucinations and bias pose when large language models are used in clinical settings?",
+    "relevant_urls": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13757853/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13324645/",
+      "https://www.who.int/publications/i/item/9789240084759"
+    ],
+    "label_rationale": "The systematic reviews address clinical hallucinations and bias in medical LLMs; WHO guidance addresses governance of large multimodal models in health."
+  }
+]

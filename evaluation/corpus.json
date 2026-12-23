@@ -1,0 +1,65 @@
+[
+  {
+    "id": "who-health-ai-governance",
+    "title": "Ethics and governance of artificial intelligence for health",
+    "url": "https://www.who.int/publications/i/item/9789240029200",
+    "published": "2021",
+    "summary": "World Health Organization guidance on the ethical design, deployment, and use of artificial intelligence in health. It describes possible uses in diagnosis, treatment, research, drug development, public health, surveillance, and outbreak response, and sets out governance principles addressing human rights, privacy, confidentiality, data protection, accountability, equity, safety, and public benefit."
+  },
+  {
+    "id": "medical-imaging-radiology-review",
+    "title": "Redefining Radiology: A Review of Artificial Intelligence Integration in Medical Imaging",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10487271/",
+    "published": "2023",
+    "summary": "A review of machine-learning and deep-learning applications in radiology, including medical-image segmentation, computer-aided diagnosis, predictive analytics, and workflow optimization. It also discusses data quality, limited interpretability, technical integration, ethical concerns, and collaboration between radiologists and AI developers."
+  },
+  {
+    "id": "external-validation-radiology-review",
+    "title": "External Validation of Deep Learning Algorithms for Radiologic Diagnosis: A Systematic Review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9152694/",
+    "published": "2022",
+    "summary": "A systematic review of external evaluations of deep-learning algorithms for image-based radiologic diagnosis. Most included algorithms showed some performance decrease on external datasets compared with internal evaluation, highlighting generalization limits and the need to test diagnostic systems across data sources and clinical settings."
+  },
+  {
+    "id": "ai-drug-discovery-review",
+    "title": "AI-Driven Drug Discovery: A Comprehensive Review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12177741/",
+    "published": "2025",
+    "summary": "A review of artificial-intelligence and machine-learning methods used across drug discovery, from target identification and hit discovery to lead optimization and preclinical safety. It covers deep learning, graph neural networks, and transformers, as well as data quality, validation, interpretability, accessibility, and translation into clinical development."
+  },
+  {
+    "id": "fda-ai-medical-devices",
+    "title": "FDA list of AI-enabled medical devices",
+    "url": "https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/list-super-intelligence-enabled-medical-devices",
+    "published": "Continuously updated",
+    "summary": "The US Food and Drug Administration maintains a resource listing medical devices authorized for marketing that were identified as incorporating artificial intelligence or related technologies. The page links to device authorization records and describes the list's scope and limitations; examples include diagnostic imaging and other clinical device applications."
+  },
+  {
+    "id": "llm-clinical-hallucinations-review",
+    "title": "Artificial intelligence hallucinations in large language models for medical education and healthcare",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13757853/",
+    "published": "2026",
+    "summary": "A scoping review of hallucinations in healthcare and medical education uses of large language models. It describes plausible but inaccurate or unsupported clinical statements, context-conflicting answers, and fabricated citations, and reviews detection, evidence checking, retrieval-augmented generation, structured prompting, human oversight, and governance as mitigation approaches."
+  },
+  {
+    "id": "medical-llm-bias-review",
+    "title": "Bias Evaluation in Medical Applications of Large Language Models: A Systematic Review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13324645/",
+    "published": "2026",
+    "summary": "A systematic review examining how bias is assessed in medical applications of large language models. It covers clinical decision support, documentation, patient communication, and research, and reports that explicit bias evaluation is inconsistent, motivating transparent, standardized assessment across populations, tasks, and clinical settings."
+  },
+  {
+    "id": "who-multimodal-ai-health-guidance",
+    "title": "Ethics and governance of artificial intelligence for health: Guidance on large multi-modal models",
+    "url": "https://www.who.int/publications/i/item/9789240084759",
+    "published": "2024",
+    "summary": "World Health Organization guidance on large multimodal models, a form of generative AI that can take different data types as input and produce varied outputs. It considers their potential use in health care, public health, scientific research, and drug development, alongside governance and ethical considerations for responsible deployment."
+  },
+  {
+    "id": "consort-ai-reporting-guidance",
+    "title": "Reporting guidelines for clinical trial reports for interventions involving artificial intelligence: the CONSORT-AI extension",
+    "url": "https://www.nature.com/articles/s41591-020-1034-x",
+    "published": "2020",
+    "summary": "The CONSORT-AI extension adds reporting items for clinical trials evaluating AI interventions. It promotes transparent descriptions of the AI system, its intended use, inputs and outputs, human-AI interaction, integration into trial settings, and analysis of performance errors so readers can assess how the intervention was evaluated."
+  }
+]
