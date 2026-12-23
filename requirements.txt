@@ -1,0 +1,15 @@
+chromadb
+fastapi
+google-genai
+httpx
+langgraph
+numpy
+pandas
+plotly
+pypdf
+python-dotenv
+requests
+sentence-transformers
+streamlit
+tavily-python
+uvicorn[standard]

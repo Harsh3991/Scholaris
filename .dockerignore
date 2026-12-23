@@ -1,0 +1,19 @@
+.env
+ .env.*
+ !.env.example
+ venv/
+ .venv/
+ __pycache__/
+ *.pyc
+ .pytest_cache/
+ .ruff_cache/
+ .coverage
+ chroma_db/
+ temp/
+ logs/
+ .git/
+ .vscode/
+ frontend/
+ tests/
+ evaluation/
+ docs/
