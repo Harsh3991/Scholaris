@@ -10,7 +10,7 @@ See [README_SETUP.md](README_SETUP.md) for installation, environment variables, 
 
 ## Features
 
-- Web research via Tavily with a limited follow-up search when evidence is weak
+- Web research via Tavily with a limited follow-up search when evidence is weak.
 - Chunking and local embeddings (sentence-transformers/all-MiniLM-L6-v2) stored in ChromaDB
 - Multi-agent analysis, verification and report generation orchestrated with LangGraph
 - Structured report with executive summary, findings, benefits, challenges, outlook and references
